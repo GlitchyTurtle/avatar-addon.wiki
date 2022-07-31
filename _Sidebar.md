@@ -1,1 +1,1 @@
-[<img src="https://i.imgur.com/i5aY8nD.png" border="0">]()
+[<img src="https://i.imgur.com/i5aY8nD.png" border="0" width="20">](https://github.com/GlitchyTurtle/Avatar-Addon/wiki/)
