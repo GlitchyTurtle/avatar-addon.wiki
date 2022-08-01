@@ -26,6 +26,13 @@ Have fun playing!
 
 # <img src="https://i.imgur.com/3YvwwQO.png" border="0" height="34">
 
+Download the mod itself, that is, all the necessary files in the .mcpack or .mcaddon format
+Open the folder with the downloaded files
+Try to open the downloaded mod (just click on the file in the .mcpack or .mcaddon format)
+It often happens that the phone cannot open the mod. In this situation, we recommend that you download the File Manager (Google Play)
+Open the File Manager, find the downloaded mod and activate it. Everything is simple!
+At this point, the installation of the mod on your phone will begin. For a while you will see a black screen. You have to wait for the installation to complete.
+
 # <img src="https://i.imgur.com/jqVUQjE.png" border="0" height="30">
 
 **Overview:**<br>
