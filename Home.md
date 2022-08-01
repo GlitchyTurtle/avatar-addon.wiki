@@ -24,6 +24,8 @@ The moves and abilities of these classes are outlined below, and also in-game wi
 
 Have fun playing!
 
+# <img src="https://i.imgur.com/3YvwwQO.png" border="0" height="27">
+
 # <img src="https://i.imgur.com/jqVUQjE.png" border="0" height="30">
 
 **Overview:**<br>
