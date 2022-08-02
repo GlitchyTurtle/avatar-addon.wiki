@@ -82,6 +82,3 @@ Firebending is known for its intense and aggressive attacking style and general 
  
 # <img src="https://i.imgur.com/1iBENgb.png" border="0" height="30">
 # <img src="https://i.imgur.com/gKmJvMM.png" border="0" height="30">
-
-# Screenshots 
-
