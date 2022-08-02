@@ -1,3 +1,4 @@
 [<img src="https://i.imgur.com/i5aY8nD.png" border="0" height="30">](https://github.com/GlitchyTurtle/Avatar-Addon/wiki/) <br />
 &emsp;&emsp;[<img src="https://i.imgur.com/uER9hPm.png" border="0" height="25">](https://github.com/GlitchyTurtle/Avatar-Addon/wiki/#-1) <br />
-&emsp;&emsp;[<img src="https://i.imgur.com/3YvwwQO.png" border="0" height="27">](https://github.com/GlitchyTurtle/Avatar-Addon/wiki/#-2)
+&emsp;&emsp;[<img src="https://i.imgur.com/3YvwwQO.png" border="0" height="27">](https://github.com/GlitchyTurtle/Avatar-Addon/wiki/#-2) <br />
+[<img src="https://i.imgur.com/BLSuXe8.png" border="0" height="30R">]()
